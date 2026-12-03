@@ -6,8 +6,8 @@
  
 - **Software Enginnering:**
   - Back-End Enginnering
-  - Machine Learning, Physical Computing, MLOps
-    - MediaPipe, PyTorch
+  - Machine Learning, Physical Computing, MLOps, LLM
+    - MediaPipe, PyTorch, Local LLM Models
 
 ## Education
 
