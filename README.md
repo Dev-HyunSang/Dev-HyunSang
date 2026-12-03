@@ -17,6 +17,7 @@
 ## Work Experience
 
 - **Software Engineer [@Alan, Inc.](https://www.alango.xyz/) (2026.09 - Current)**
+  - Development of a Sign Language Translator Using Machine Learning
 
 - **Cyber Security MOS @ROK Army(Headquarters) Cyber Operations Center (2024.03. – 2025.09.)**
   - **CERT(Computer Emergency Response Team)**
